@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="docs/md_images/zeal8bitos.png" alt="Zeal 8-bit OS logo" />
+    <img src="docs/md_images/zeal8bitos.png" alt="Z80 MS-AUS OSlogo" />
 </p>
 <p align="center">
     <a href="https://opensource.org/licenses/Apache-2.0">
