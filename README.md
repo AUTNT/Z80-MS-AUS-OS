@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="docs/md_images/Z80 MS-AUS OS.png" alt="Z80 MS-AUS OSlogo" />
+    <img src="docs/md_images/Z80MS-AUSOS.png" alt="Z80 MS-AUS OSlogo" />
 </p>
 <p align="center">
     <a href="https://opensource.org/licenses/Apache-2.0">
